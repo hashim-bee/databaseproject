@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: rgb(230, 252, 252);
+    }
+    nav{
+        background-color: rgb(243, 214, 176);
+    }
+    
+</style>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="{% url 'show_data' %}">All Data</a></li>
+                    <li><a href="{% url 'create-course' %}">Create Course</a></li>
+                    <li><a href="{% url 'create-profile' %}">Create Profiles</a></li>
+                    <li><a href="{% url 'create-student' %}">Create Students</a></li>
+                    <li><a href="{% url 'assign-students' %}">Assign Student</a></li>
+                    <li><a href="{% url 'create-teacher' %}">Create Teacher</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    {% block content %}
+
+    {% endblock %}
+</body>
+
+</html>

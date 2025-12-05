@@ -1,0 +1,13 @@
+{% extends 'school/base.html' %}
+
+{% block content %}
+<body>
+    <h2>Create Profile</h2>
+    <form method="post">
+    {% csrf_token %}
+    {{ user_form.as_p }}
+    {{ profile_form.as_p }}
+    <button tyype="submit">Save</button>
+</form>
+</body>
+{% endblock %}
